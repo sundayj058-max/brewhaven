@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    width: 1100px;
+    margin: 0px 100px;
+}
+
+.menu {
+    background-color: rgb(44, 33, 33);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 20px 80px;
+    align-items: center;
+}
+
+.logo h1 {
+    color: rgb(95, 105, 68);
+}
+
+.logo span{
+    color: yellow;
+}
+
+.link a {
+    text-decoration: none;
+    color: rgb(126, 126, 21);
+    padding: 12px;
+}
+
+.sign-up {
+    background-color: rgb(44, 33, 33);
+    padding: 10px;
+    border-radius: 15px;
+    color: rgb(126, 126, 21);
+    border: 1px solid rgb(126, 126, 21);
+    margin: 5px;
+}
+
+.order {
+    background-color: rgb(145, 67, 67);
+    border-radius: 10px;
+    color: white;
+    border: 1px solid rgb(126, 126, 21);
+    padding: 10px;
+    margin: 5px;
+}
+.text p{
+    color: rgb(126, 126, 21);
+    padding-top: 20px;
+    
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: wrap;   
+}
+
+.image{
+    margin-left: 30px;
+    
+}
+
+
+
+.flex h1{
+    color: white;
+    margin-top: 80px;
+}
+.flex span{
+    color: yellow;
+}
+
+.flex p{
+    color: white;
+    margin-top: 25px;
+    
+}
+
+.btn{
+    margin-left: 40px;
+}
+
+.explore {
+    background-color:rgb(145, 67, 67);
+    border-radius: 30px;
+    color: white;
+    border: 1px solid rgb(126, 126, 21);
+    padding: 10px;
+    margin: 5px;
+    margin-top: 120px;
+}
+
+.visit{
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    border: 1px solid rgb(126, 126, 21);
+    padding: 10px;
+    margin: 5px;
+}
+
